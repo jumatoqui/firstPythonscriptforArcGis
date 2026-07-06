@@ -6,10 +6,10 @@ print(arcpy.env.workspace)
 
 arcpy.PairwiseBuffer_analysis(
     in_features="BuildingFootprints_Nort_Clip",
-    out_feature_class="InCampus10",
-    buffer_distance_or_field="50 Meters",
+    out_feature_class="CircusInCampus50",
+    buffer_distance_or_field="80 Meters",
     dissolve_option="NONE",
-    dissolve_field="",
+    dissolve_field="ALL",
     method="PLANAR")
 
 
